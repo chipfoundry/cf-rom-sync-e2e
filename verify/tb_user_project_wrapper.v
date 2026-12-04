@@ -23,6 +23,7 @@ module tb_user_project_wrapper;
     reg  rst = 1'b1;
     wire [37:0] io_out;
     wire done = io_out[37];
+    wire pass = io_out[36];
 
     user_project_wrapper dut (
         .wb_clk_i (clk),
@@ -113,11 +114,12 @@ module tb_user_project_wrapper;
         $display("data1 ROM : %0d match, %0d mismatch (of 1024)", rom_ok_data, rom_bad_data);
         $display("SRAM      : %0d match, %0d mismatch (of 1024)", sram_ok, sram_bad);
         $display("images differ at %0d of 1024 addresses", image_diff);
+        $display("io_out[36] self_test_pass = %b, io_out[37] self_test_done = %b", pass, done);
 
         if (rom_ok_boot == 1024 && rom_bad_boot == 0 &&
             rom_ok_data == 1024 && rom_bad_data == 0 &&
             sram_ok == 1024     && sram_bad == 0 &&
-            image_diff > 0) begin
+            image_diff > 0 && pass === 1'b1 && done === 1'b1) begin
             $display("PASS: ROM images and SRAM read-back confirmed");
         end else begin
             $display("FAIL");

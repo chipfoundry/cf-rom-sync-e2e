@@ -8,8 +8,9 @@
 // Sequencer (starts on reset release, runs once):
 //   1. ROM read: addresses 0..1023 are presented on rom_addr.
 //   2. SRAM write: word a gets sram_pattern(a).
-//   3. SRAM read: word a is read back.
+//   3. SRAM read: word a is read back and compared to sram_pattern(a).
 //   then self_test_done is raised and the sequencer stops.
+//   self_test_pass is high with self_test_done when every read matched.
 //
 // Power: with USE_POWER_PINS, VPWR and VGND carry the core supply and ground.
 // The SRAM's vpwrac and vpwrpc are signal pins (LEF USE SIGNAL), so they are
@@ -27,7 +28,8 @@ module selftest_core (
     output wire [9:0] rom_addr,
     output wire       rom_en,
     output wire       rom_oe,
-    output wire       self_test_done
+    output wire       self_test_done,
+    output wire       self_test_pass
 );
 
     localparam [1:0] PH_ROM = 2'd0, PH_WR = 2'd1, PH_RD = 2'd2, PH_DONE = 2'd3;
@@ -50,7 +52,6 @@ module selftest_core (
         end
     end
 
-    assign self_test_done = (phase == PH_DONE);
     assign rom_addr       = addr;
     assign rom_en         = 1'b1;
     assign rom_oe         = 1'b1;
@@ -65,6 +66,40 @@ module selftest_core (
 
     wire [31:0] sram_do;
     wire        sram_scan_out;
+
+    // Read-back check. The flow-through SRAM shows the word read in the
+    // previous cycle on DO, so the compare is one cycle behind the address.
+    reg        rd_q;
+    reg  [9:0] rd_addr_q;
+    reg        sram_fail;
+    always @(posedge CLK) begin
+        if (RST) begin
+            rd_q      <= 1'b0;
+            rd_addr_q <= 10'd0;
+            sram_fail <= 1'b0;
+        end else begin
+            rd_q      <= sram_rd;
+            rd_addr_q <= addr;
+            if (rd_q && (sram_do !== sram_pattern(rd_addr_q)))
+                sram_fail <= 1'b1;
+        end
+    end
+
+    // The last compare lands two edges after the sequencer reaches PH_DONE.
+    // Delay done by two edges so done and pass are valid together.
+    reg done_q1, done_q2;
+    always @(posedge CLK) begin
+        if (RST) begin
+            done_q1 <= 1'b0;
+            done_q2 <= 1'b0;
+        end else begin
+            done_q1 <= (phase == PH_DONE);
+            done_q2 <= done_q1;
+        end
+    end
+
+    assign self_test_done = done_q2;
+    assign self_test_pass = done_q2 & ~sram_fail;
 
     // CF_SRAM_1024x32: single-port, flow-through read. Active mode per the
     // CF_SRAM integration doc: WLOFF=0, WLBI=0, TM=0, SM=0, scan inputs low.

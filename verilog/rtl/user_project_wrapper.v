@@ -9,7 +9,7 @@
 //
 // The ROM tags select the images. Do not rename the cells by hand.
 //
-// self_test_done drives io_out[37]. The other pads and the Wishbone and
+// self_test_done drives io_out[37] and self_test_pass drives io_out[36]. The other pads and the Wishbone and
 // logic-analyzer ports are unused: outputs are driven low and inputs are ignored.
 
 `default_nettype none
@@ -64,6 +64,7 @@ module user_project_wrapper #(
     wire       rom_en;
     wire       rom_oe;
     wire       self_test_done;
+    wire       self_test_pass;
 
     selftest_core u_selftest (
 `ifdef USE_POWER_PINS
@@ -75,7 +76,8 @@ module user_project_wrapper #(
         .rom_addr     (rom_addr),
         .rom_en       (rom_en),
         .rom_oe       (rom_oe),
-        .self_test_done(self_test_done)
+        .self_test_done(self_test_done),
+        .self_test_pass(self_test_pass)
     );
 
     // ------------------------------------------------------------------
@@ -112,8 +114,8 @@ module user_project_wrapper #(
     // ------------------------------------------------------------------
     // Pads and unused Caravel outputs
     // ------------------------------------------------------------------
-    assign io_out = {self_test_done, {(`MPRJ_IO_PADS-1){1'b0}}};
-    assign io_oeb = {1'b0, {(`MPRJ_IO_PADS-1){1'b1}}};
+    assign io_out = {self_test_done, self_test_pass, {(`MPRJ_IO_PADS-2){1'b0}}};
+    assign io_oeb = {1'b0, 1'b0, {(`MPRJ_IO_PADS-2){1'b1}}};
 
     assign wbs_ack_o  = 1'b0;
     assign wbs_dat_o  = 32'd0;

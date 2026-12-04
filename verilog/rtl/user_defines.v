@@ -52,9 +52,9 @@
 // up in a state that can be used immediately without depending on
 // the management SoC to run a startup program to configure the GPIOs.
 
-// This design: io_out[37] (GPIO 37) drives self_test_done, so GPIO 37 is a user
-// output. Unused pads follow the standard CF project settings: management-owned
-// pads as mgmt input, unused user pads as analog.
+// This design: io_out[37] (GPIO 37) drives self_test_done and io_out[36] (GPIO 36)
+// drives self_test_pass, so both are user outputs. Unused pads follow the standard
+// CF project settings: management-owned pads as mgmt input, unused user pads as analog.
 `define USER_CONFIG_GPIO_5_INIT  `GPIO_MODE_MGMT_STD_INPUT_NOPULL
 `define USER_CONFIG_GPIO_6_INIT  `GPIO_MODE_MGMT_STD_INPUT_NOPULL
 `define USER_CONFIG_GPIO_7_INIT  `GPIO_MODE_USER_STD_ANALOG
@@ -89,7 +89,7 @@
 `define USER_CONFIG_GPIO_33_INIT `GPIO_MODE_MGMT_STD_INPUT_NOPULL
 `define USER_CONFIG_GPIO_34_INIT `GPIO_MODE_MGMT_STD_INPUT_NOPULL
 `define USER_CONFIG_GPIO_35_INIT `GPIO_MODE_MGMT_STD_INPUT_NOPULL
-`define USER_CONFIG_GPIO_36_INIT `GPIO_MODE_MGMT_STD_INPUT_NOPULL
+`define USER_CONFIG_GPIO_36_INIT `GPIO_MODE_USER_STD_OUTPUT
 `define USER_CONFIG_GPIO_37_INIT `GPIO_MODE_USER_STD_OUTPUT
 
 `endif // __USER_DEFINES_H
