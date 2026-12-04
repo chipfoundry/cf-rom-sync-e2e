@@ -20,7 +20,8 @@
 .SILENT: clean all
 
 
-PATTERNS = io_ports la_test1 la_test2 wb_port mprj_stimulus
+# No Verilog DV patterns: the Caravel counter/LA example tests were removed with user_proj_example.
+PATTERNS =
 
 all:  ${PATTERNS}
 

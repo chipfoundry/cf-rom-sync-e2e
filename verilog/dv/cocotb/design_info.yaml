@@ -1,8 +1,8 @@
-CARAVEL_ROOT: /usr/caravel_user_project/caravel
-MCW_ROOT: /usr/caravel_user_project/mgmt_core_wrapper
+CARAVEL_ROOT: /Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/caravel
+MCW_ROOT: /Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/mgmt_core_wrapper
 PDK: sky130A
-PDK_ROOT: /usr/pdk
-USER_PROJECT_ROOT: /usr/caravel_user_project
+PDK_ROOT: /Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/dependencies/pdks
+USER_PROJECT_ROOT: /Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e
 caravan: false
 clk: 25
 emailto:
