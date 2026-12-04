@@ -5,7 +5,8 @@
         "dir::../../verilog/rtl/user_project_wrapper.v"
     ],
     "PNR_SDC_FILE": "dir::signoff.sdc",
-    
+    "SYNTH_USE_PG_PINS_DEFINES": "USE_POWER_PINS",
+
     "//": "Hardening strategy variables (this is for 1-Macro-First Hardening). Visit https://docs.google.com/document/d/1pf-wbpgjeNEM-1TcvX2OJTkHjqH_C9p-LURCASS0Zo8 for more info",
     "SYNTH_ELABORATE_ONLY": true,
     "RUN_POST_GPL_DESIGN_REPAIR": false,
@@ -18,44 +19,73 @@
     "RUN_CTS": false,
     "RUN_IRDROP_REPORT": false,
     "ERROR_ON_SYNTH_CHECKS": false,
+    "IGNORE_DISCONNECTED_MODULES": [
+        "user_project_wrapper"
+    ],
 
-    "//": "Macros configurations",
+    "//": "Macros configurations. Tagged ROMs use the build views; selftest_core is the intermediate macro (CF_SRAM_1024x32 inside), hardened from openlane/selftest_core and copied in by openlane/copy_views.sh.",
     "MACROS": {
-        "user_proj_example": {
+        "CF_ROM_SYNC__boot": {
             "gds": [
-                "dir::../../gds/user_proj_example.gds"
+                "dir::../../build/boot/gds/CF_ROM_SYNC__boot.gds"
             ],
             "lef": [
-                "dir::../../lef/user_proj_example.lef"
+                "dir::../../build/boot/lef/CF_ROM_SYNC__boot.lef"
+            ],
+            "nl": [
+                "dir::../../build/CF_ROM_SYNC__boot_lvs.v"
             ],
             "instances": {
-                "mprj": {
-                    "location": [60, 15],
+                "u_rom_boot": {
+                    "location": [100, 100],
                     "orientation": "N"
                 }
-            },
-            "nl": [
-                "dir::../../verilog/gl/user_proj_example.v"
+            }
+        },
+        "CF_ROM_SYNC__data1": {
+            "gds": [
+                "dir::../../build/data1/gds/CF_ROM_SYNC__data1.gds"
             ],
-            "spef": {
-                "min_*": [
-                    "dir::../../spef/multicorner/user_proj_example.min.spef"
-                ],
-                "nom_*": [
-                    "dir::../../spef/multicorner/user_proj_example.nom.spef"
-                ],
-                "max_*": [
-                    "dir::../../spef/multicorner/user_proj_example.max.spef"
-                ]
-            },
-            "lib": {
-                "*": "dir::../../lib/user_proj_example.lib"
+            "lef": [
+                "dir::../../build/data1/lef/CF_ROM_SYNC__data1.lef"
+            ],
+            "nl": [
+                "dir::../../build/CF_ROM_SYNC__data1_lvs.v"
+            ],
+            "instances": {
+                "u_rom_data1": {
+                    "location": [320, 100],
+                    "orientation": "N"
+                }
+            }
+        },
+        "selftest_core": {
+            "gds": [
+                "dir::../../gds/selftest_core.gds"
+            ],
+            "lef": [
+                "dir::../../lef/selftest_core.lef"
+            ],
+            "nl": [
+                "dir::../../verilog/gl/selftest_core.v"
+            ],
+            "instances": {
+                "u_selftest": {
+                    "location": [100, 280],
+                    "orientation": "N"
+                }
             }
         }
     },
-    "PDN_MACRO_CONNECTIONS": ["mprj vccd2 vssd2 vccd1 vssd1"],
+    "PDN_MACRO_CONNECTIONS": [
+        "u_rom_boot vccd1 vssd1 vpwr vgnd",
+        "u_rom_data1 vccd1 vssd1 vpwr vgnd",
+        "u_selftest vccd1 vssd1 VPWR VGND"
+    ],
 
     "//": "PDN configurations",
+    "FP_PDN_HORIZONTAL_HALO": 10,
+    "FP_PDN_VERTICAL_HALO": 10,
     "FP_PDN_VOFFSET": 5,
     "FP_PDN_HOFFSET": 5,
     "FP_PDN_VWIDTH": 3.1,
@@ -66,8 +96,15 @@
     "FP_PDN_HPITCH": 180,
     "ERROR_ON_PDN_VIOLATIONS": false,
 
-    "//": "Magic variables",
-    "MAGIC_DRC_USE_GDS": true,
+    "//": "Magic. The ROM GDS files are public-abstract views, so skip Magic DRC and extract the leaf cores as abstracts (same as the CF_ROM_SYNC reference project).",
+    "RUN_MAGIC_DRC": false,
+    "MAGIC_DRC_USE_GDS": false,
+    "MAGIC_EXT_USE_GDS": false,
+    "MAGIC_CAPTURE_ERRORS": false,
+    "MAGIC_EXT_ABSTRACT_CELLS": [
+        "^CF_ROM_SYNC_core__boot$",
+        "^CF_ROM_SYNC_core__data1$"
+    ],
 
     "DRT_THREADS": 1,
     "MAX_TRANSITION_CONSTRAINT": 1.5,

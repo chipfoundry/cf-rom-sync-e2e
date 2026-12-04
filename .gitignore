@@ -15,3 +15,7 @@
 /logs
 openlane2-venv
 design_info.yaml
+
+# testbench build output and vendored IP exceptions
+build/tb
+!verify/*.hex
