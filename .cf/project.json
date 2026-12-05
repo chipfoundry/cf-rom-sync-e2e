@@ -4,9 +4,9 @@
     "name": "cf-rom-sync-e2e",
     "type": "digital",
     "user": "jdicorpo",
-    "version": "1",
+    "version": "2",
     "description": "End-to-end test: two tagged CF_ROM_SYNC instances (boot, data1) and a CF_SRAM_1024x32 self-test, on the caravel_user_project template.",
-    "user_project_wrapper_hash": "",
+    "user_project_wrapper_hash": "1d4de0e00902c3ce43be0d04baed93e03e767c3b209c8cb03c83ba5ba3cddaf3",
     "submission_state": "Draft",
     "github_repo_url": "https://github.com/chipfoundry/cf-rom-sync-e2e",
     "platform_project_id": "d6f0566e-e6f3-4571-843e-6d79892710fd"

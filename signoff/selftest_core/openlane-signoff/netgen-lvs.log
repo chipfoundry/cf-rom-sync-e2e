@@ -1,0 +1,1019 @@
+Netgen 1.5.278 compiled on Sun Sep 29 13:26:42 UTC 2024
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Warning:  A case-insensitive file has been read and so the	verilog file must be treated case-insensitive to match.
+Reading SPICE netlist file '/Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_12.spice'...
+Call to undefined subcircuit sky130_fd_pr__pfet_01v8_hvt
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__nfet_01v8
+Creating placeholder cell definition.
+Reading SPICE netlist file '/Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_20_12.spice'...
+Reading SPICE netlist file '/Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_40_12.spice'...
+Reading SPICE netlist file '/Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_60_12.spice'...
+Reading SPICE netlist file '/Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_80_12.spice'...
+Reading SPICE netlist file '/Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__fill_12.spice'...
+Reading SPICE netlist file '/Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__fill_2.spice'...
+Reading SPICE netlist file '/Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__fill_4.spice'...
+Reading SPICE netlist file '/Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__fill_8.spice'...
+Reading SPICE netlist file '/Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_fd_sc_hd.spice'...
+Call to undefined subcircuit sky130_fd_pr__res_generic_po
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__special_nfet_01v8
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__diode_pw2nd_05v5
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__special_pfet_01v8_hvt
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_sc_hd__nand2_2
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_sc_hd__nor2_2
+Creating placeholder cell definition.
+Warning:  A case-insensitive file has been read and so the	verilog file must be treated case-insensitive to match.
+Note:  Implicit pin LO in instance u_sram_48 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance selftest_core_49 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance selftest_core_50 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_51 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_52 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_53 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_54 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_55 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_56 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_57 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_58 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_59 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_60 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_61 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_62 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_63 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_64 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_65 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_66 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_67 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_68 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_69 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_70 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_71 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_72 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_73 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_74 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_75 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_76 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_77 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_78 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_79 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_80 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_81 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_82 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_83 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_84 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_85 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_86 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_87 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_88 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_89 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_90 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance selftest_core_25 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_26 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_27 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_28 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_29 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_30 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_31 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_32 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_33 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_34 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_35 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_36 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_37 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_38 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_39 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_40 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_41 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_42 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_43 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_44 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_45 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin HI in instance u_sram_46 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin LO in instance u_sram_47 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Creating placeholder cell definition for module CF_SRAM_1024x32.
+Note:  Implicit pin HI in instance selftest_core_24 of sky130_fd_sc_hd__conb_1 in cell selftest_core
+Note:  Implicit pin Y in instance clkload0 of sky130_fd_sc_hd__clkinv_16 in cell selftest_core
+Treating empty subcircuits as black-box cells
+Generating JSON file result
+
+Reading setup file /nix/store/qx9hc4l6vr4pbhihbl6i832pf0ng5mlv-python3-3.11.9-env/lib/python3.11/site-packages/librelane/scripts/netgen/setup.tcl
+
+Model sky130_fd_pr__res_generic_po pin 1 == 2
+No property value found for device sky130_fd_pr__res_generic_po
+No property mult found for device sky130_fd_pr__res_generic_po
+Model sky130_fd_pr__nfet_01v8 pin 1 == 3
+No property mult found for device sky130_fd_pr__nfet_01v8
+No property sa found for device sky130_fd_pr__nfet_01v8
+No property sb found for device sky130_fd_pr__nfet_01v8
+No property sd found for device sky130_fd_pr__nfet_01v8
+No property nf found for device sky130_fd_pr__nfet_01v8
+No property nrd found for device sky130_fd_pr__nfet_01v8
+No property nrs found for device sky130_fd_pr__nfet_01v8
+No property area found for device sky130_fd_pr__nfet_01v8
+No property perim found for device sky130_fd_pr__nfet_01v8
+No property topography found for device sky130_fd_pr__nfet_01v8
+Model sky130_fd_pr__pfet_01v8_hvt pin 1 == 3
+No property mult found for device sky130_fd_pr__pfet_01v8_hvt
+No property sa found for device sky130_fd_pr__pfet_01v8_hvt
+No property sb found for device sky130_fd_pr__pfet_01v8_hvt
+No property sd found for device sky130_fd_pr__pfet_01v8_hvt
+No property nf found for device sky130_fd_pr__pfet_01v8_hvt
+No property nrd found for device sky130_fd_pr__pfet_01v8_hvt
+No property nrs found for device sky130_fd_pr__pfet_01v8_hvt
+No property area found for device sky130_fd_pr__pfet_01v8_hvt
+No property perim found for device sky130_fd_pr__pfet_01v8_hvt
+No property topography found for device sky130_fd_pr__pfet_01v8_hvt
+Model sky130_fd_pr__special_nfet_01v8 pin 1 == 3
+No property as found for device sky130_fd_pr__special_nfet_01v8
+No property ad found for device sky130_fd_pr__special_nfet_01v8
+No property ps found for device sky130_fd_pr__special_nfet_01v8
+No property pd found for device sky130_fd_pr__special_nfet_01v8
+No property mult found for device sky130_fd_pr__special_nfet_01v8
+No property sa found for device sky130_fd_pr__special_nfet_01v8
+No property sb found for device sky130_fd_pr__special_nfet_01v8
+No property sd found for device sky130_fd_pr__special_nfet_01v8
+No property nf found for device sky130_fd_pr__special_nfet_01v8
+No property nrd found for device sky130_fd_pr__special_nfet_01v8
+No property nrs found for device sky130_fd_pr__special_nfet_01v8
+No property area found for device sky130_fd_pr__special_nfet_01v8
+No property perim found for device sky130_fd_pr__special_nfet_01v8
+No property topography found for device sky130_fd_pr__special_nfet_01v8
+Model sky130_fd_pr__special_pfet_01v8_hvt pin 1 == 3
+No property as found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property ad found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property ps found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property pd found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property mult found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property sa found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property sb found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property sd found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property nf found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property nrd found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property nrs found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property area found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property perim found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property topography found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property value found for device sky130_fd_pr__diode_pw2nd_05v5
+No property mult found for device sky130_fd_pr__diode_pw2nd_05v5
+Comparison output logged to file /Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/openlane/selftest_core/runs/26_12_05_10_47/63-netgen-lvs/reports/lvs.netgen.rpt
+Logging to file "/Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/openlane/selftest_core/runs/26_12_05_10_47/63-netgen-lvs/reports/lvs.netgen.rpt" enabled
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__decap_3'
+Circuit sky130_fd_sc_hd__decap_3 contains 0 device instances.
+Circuit contains 0 nets, and 4 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__decap_3'
+Circuit sky130_fd_sc_hd__decap_3 contains 2 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   1
+Circuit contains 4 nets.
+
+Circuit sky130_fd_sc_hd__decap_3 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_ef_sc_hd__decap_40_12'
+Circuit sky130_ef_sc_hd__decap_40_12 contains 0 device instances.
+Circuit contains 0 nets, and 4 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_ef_sc_hd__decap_40_12'
+Circuit sky130_ef_sc_hd__decap_40_12 contains 2 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   1
+Circuit contains 4 nets.
+
+Circuit sky130_ef_sc_hd__decap_40_12 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__fill_4'
+Circuit sky130_fd_sc_hd__fill_4 contains 0 device instances.
+Circuit contains 0 nets, and 4 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__fill_4'
+Circuit sky130_fd_sc_hd__fill_4 contains 0 device instances.
+Circuit contains 0 nets, and 4 disconnected pins.
+
+Circuit sky130_fd_sc_hd__fill_4 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__tapvpwrvgnd_1'
+Circuit sky130_fd_sc_hd__tapvpwrvgnd_1 contains 0 device instances.
+Circuit contains 0 nets, and 2 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__tapvpwrvgnd_1'
+Circuit sky130_fd_sc_hd__tapvpwrvgnd_1 contains 0 device instances.
+Circuit contains 0 nets, and 2 disconnected pins.
+
+Circuit sky130_fd_sc_hd__tapvpwrvgnd_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__fill_1'
+Circuit sky130_fd_sc_hd__fill_1 contains 0 device instances.
+Circuit contains 0 nets, and 4 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__fill_1'
+Circuit sky130_fd_sc_hd__fill_1 contains 0 device instances.
+Circuit contains 0 nets, and 4 disconnected pins.
+
+Circuit sky130_fd_sc_hd__fill_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__fill_8'
+Circuit sky130_fd_sc_hd__fill_8 contains 0 device instances.
+Circuit contains 0 nets, and 4 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__fill_8'
+Circuit sky130_fd_sc_hd__fill_8 contains 0 device instances.
+Circuit contains 0 nets, and 4 disconnected pins.
+
+Circuit sky130_fd_sc_hd__fill_8 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__fill_2'
+Circuit sky130_fd_sc_hd__fill_2 contains 0 device instances.
+Circuit contains 0 nets, and 4 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__fill_2'
+Circuit sky130_fd_sc_hd__fill_2 contains 0 device instances.
+Circuit contains 0 nets, and 4 disconnected pins.
+
+Circuit sky130_fd_sc_hd__fill_2 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o2bb2a_1'
+Circuit sky130_fd_sc_hd__o2bb2a_1 contains 0 device instances.
+Circuit contains 0 nets, and 9 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o2bb2a_1'
+Circuit sky130_fd_sc_hd__o2bb2a_1 contains 12 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+Circuit contains 14 nets.
+
+Circuit sky130_fd_sc_hd__o2bb2a_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__diode_2'
+Circuit sky130_fd_sc_hd__diode_2 contains 0 device instances.
+Circuit contains 0 nets, and 5 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__diode_2'
+Circuit sky130_fd_sc_hd__diode_2 contains 1 device instances.
+  Class: sky130_fd_pr__diode_pw2nd_05v5 instances:   1
+Circuit contains 2 nets, and 3 disconnected pins.
+
+Circuit sky130_fd_sc_hd__diode_2 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__buf_1'
+Circuit sky130_fd_sc_hd__buf_1 contains 0 device instances.
+Circuit contains 0 nets, and 6 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__buf_1'
+Circuit sky130_fd_sc_hd__buf_1 contains 4 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+Circuit contains 7 nets.
+
+Circuit sky130_fd_sc_hd__buf_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__dfxtp_4'
+Circuit sky130_fd_sc_hd__dfxtp_4 contains 0 device instances.
+Circuit contains 0 nets, and 7 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__dfxtp_4'
+Circuit sky130_fd_sc_hd__dfxtp_4 contains 30 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:  11
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  15
+  Class: sky130_fd_pr__special_nfet_01v8 instances:   4
+Circuit contains 18 nets.
+
+Circuit sky130_fd_sc_hd__dfxtp_4 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__conb_1'
+Circuit sky130_fd_sc_hd__conb_1 contains 0 device instances.
+Circuit contains 0 nets, and 6 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__conb_1'
+Circuit sky130_fd_sc_hd__conb_1 contains 2 device instances.
+  Class: sky130_fd_pr__res_generic_po instances:   2
+Circuit contains 4 nets, and 2 disconnected pins.
+
+Circuit sky130_fd_sc_hd__conb_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__or4bb_1'
+Circuit sky130_fd_sc_hd__or4bb_1 contains 0 device instances.
+Circuit contains 0 nets, and 9 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__or4bb_1'
+Circuit sky130_fd_sc_hd__or4bb_1 contains 14 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   7
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   7
+Circuit contains 15 nets.
+
+Circuit sky130_fd_sc_hd__or4bb_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__dlygate4sd3_1'
+Circuit sky130_fd_sc_hd__dlygate4sd3_1 contains 0 device instances.
+Circuit contains 0 nets, and 6 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__dlygate4sd3_1'
+Circuit sky130_fd_sc_hd__dlygate4sd3_1 contains 8 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+Circuit contains 9 nets.
+
+Circuit sky130_fd_sc_hd__dlygate4sd3_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'CF_SRAM_1024x32'
+Circuit CF_SRAM_1024x32 contains 0 device instances.
+Circuit contains 0 nets, and 125 disconnected pins.
+Contents of circuit 2:  Circuit: 'CF_SRAM_1024x32'
+Circuit CF_SRAM_1024x32 contains 0 device instances.
+Circuit contains 0 nets.
+
+Circuit CF_SRAM_1024x32 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__or4_4'
+Circuit sky130_fd_sc_hd__or4_4 contains 0 device instances.
+Circuit contains 0 nets, and 9 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__or4_4'
+Circuit sky130_fd_sc_hd__or4_4 contains 16 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   8
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   8
+Circuit contains 13 nets.
+
+Circuit sky130_fd_sc_hd__or4_4 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__clkinv_16'
+Circuit sky130_fd_sc_hd__clkinv_16 contains 0 device instances.
+Circuit contains 0 nets, and 6 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__clkinv_16'
+Circuit sky130_fd_sc_hd__clkinv_16 contains 40 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:  16
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  24
+Circuit contains 6 nets.
+
+Circuit sky130_fd_sc_hd__clkinv_16 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a31o_1'
+Circuit sky130_fd_sc_hd__a31o_1 contains 0 device instances.
+Circuit contains 0 nets, and 9 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a31o_1'
+Circuit sky130_fd_sc_hd__a31o_1 contains 10 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+Circuit contains 13 nets.
+
+Circuit sky130_fd_sc_hd__a31o_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__clkbuf_16'
+Circuit sky130_fd_sc_hd__clkbuf_16 contains 0 device instances.
+Circuit contains 0 nets, and 6 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__clkbuf_16'
+Circuit sky130_fd_sc_hd__clkbuf_16 contains 40 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:  20
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  20
+Circuit contains 7 nets.
+
+Circuit sky130_fd_sc_hd__clkbuf_16 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__dfxtp_1'
+Circuit sky130_fd_sc_hd__dfxtp_1 contains 0 device instances.
+Circuit contains 0 nets, and 7 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__dfxtp_1'
+Circuit sky130_fd_sc_hd__dfxtp_1 contains 24 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   8
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  12
+  Class: sky130_fd_pr__special_nfet_01v8 instances:   4
+Circuit contains 18 nets.
+
+Circuit sky130_fd_sc_hd__dfxtp_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nand2_1'
+Circuit sky130_fd_sc_hd__nand2_1 contains 0 device instances.
+Circuit contains 0 nets, and 7 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nand2_1'
+Circuit sky130_fd_sc_hd__nand2_1 contains 4 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+Circuit contains 8 nets.
+
+Circuit sky130_fd_sc_hd__nand2_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a21oi_1'
+Circuit sky130_fd_sc_hd__a21oi_1 contains 0 device instances.
+Circuit contains 0 nets, and 8 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a21oi_1'
+Circuit sky130_fd_sc_hd__a21oi_1 contains 6 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+Circuit contains 10 nets.
+
+Circuit sky130_fd_sc_hd__a21oi_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__and2b_1'
+Circuit sky130_fd_sc_hd__and2b_1 contains 0 device instances.
+Circuit contains 0 nets, and 7 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__and2b_1'
+Circuit sky130_fd_sc_hd__and2b_1 contains 8 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+Circuit contains 10 nets.
+
+Circuit sky130_fd_sc_hd__and2b_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__or2_1'
+Circuit sky130_fd_sc_hd__or2_1 contains 0 device instances.
+Circuit contains 0 nets, and 7 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__or2_1'
+Circuit sky130_fd_sc_hd__or2_1 contains 6 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+Circuit contains 9 nets.
+
+Circuit sky130_fd_sc_hd__or2_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o21a_1'
+Circuit sky130_fd_sc_hd__o21a_1 contains 0 device instances.
+Circuit contains 0 nets, and 8 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o21a_1'
+Circuit sky130_fd_sc_hd__o21a_1 contains 8 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+Circuit contains 11 nets.
+
+Circuit sky130_fd_sc_hd__o21a_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__mux2_1'
+Circuit sky130_fd_sc_hd__mux2_1 contains 0 device instances.
+Circuit contains 0 nets, and 8 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__mux2_1'
+Circuit sky130_fd_sc_hd__mux2_1 contains 12 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+Circuit contains 14 nets.
+
+Circuit sky130_fd_sc_hd__mux2_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__and3_1'
+Circuit sky130_fd_sc_hd__and3_1 contains 0 device instances.
+Circuit contains 0 nets, and 8 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__and3_1'
+Circuit sky130_fd_sc_hd__and3_1 contains 8 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+Circuit contains 11 nets.
+
+Circuit sky130_fd_sc_hd__and3_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__xor2_1'
+Circuit sky130_fd_sc_hd__xor2_1 contains 0 device instances.
+Circuit contains 0 nets, and 7 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__xor2_1'
+Circuit sky130_fd_sc_hd__xor2_1 contains 10 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+Circuit contains 11 nets.
+
+Circuit sky130_fd_sc_hd__xor2_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__inv_2'
+Circuit sky130_fd_sc_hd__inv_2 contains 0 device instances.
+Circuit contains 0 nets, and 6 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__inv_2'
+Circuit sky130_fd_sc_hd__inv_2 contains 4 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+Circuit contains 6 nets.
+
+Circuit sky130_fd_sc_hd__inv_2 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nor2_1'
+Circuit sky130_fd_sc_hd__nor2_1 contains 0 device instances.
+Circuit contains 0 nets, and 7 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nor2_1'
+Circuit sky130_fd_sc_hd__nor2_1 contains 4 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+Circuit contains 8 nets.
+
+Circuit sky130_fd_sc_hd__nor2_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nor3b_1'
+Circuit sky130_fd_sc_hd__nor3b_1 contains 0 device instances.
+Circuit contains 0 nets, and 8 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nor3b_1'
+Circuit sky130_fd_sc_hd__nor3b_1 contains 8 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+Circuit contains 11 nets.
+
+Circuit sky130_fd_sc_hd__nor3b_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__and4_1'
+Circuit sky130_fd_sc_hd__and4_1 contains 0 device instances.
+Circuit contains 0 nets, and 9 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__and4_1'
+Circuit sky130_fd_sc_hd__and4_1 contains 10 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+Circuit contains 13 nets.
+
+Circuit sky130_fd_sc_hd__and4_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__and2_1'
+Circuit sky130_fd_sc_hd__and2_1 contains 0 device instances.
+Circuit contains 0 nets, and 7 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__and2_1'
+Circuit sky130_fd_sc_hd__and2_1 contains 6 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+Circuit contains 9 nets.
+
+Circuit sky130_fd_sc_hd__and2_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a21o_1'
+Circuit sky130_fd_sc_hd__a21o_1 contains 0 device instances.
+Circuit contains 0 nets, and 8 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a21o_1'
+Circuit sky130_fd_sc_hd__a21o_1 contains 8 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+Circuit contains 11 nets.
+
+Circuit sky130_fd_sc_hd__a21o_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a41o_1'
+Circuit sky130_fd_sc_hd__a41o_1 contains 0 device instances.
+Circuit contains 0 nets, and 10 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a41o_1'
+Circuit sky130_fd_sc_hd__a41o_1 contains 12 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+Circuit contains 15 nets.
+
+Circuit sky130_fd_sc_hd__a41o_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__buf_4'
+Circuit sky130_fd_sc_hd__buf_4 contains 0 device instances.
+Circuit contains 0 nets, and 6 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__buf_4'
+Circuit sky130_fd_sc_hd__buf_4 contains 10 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+Circuit contains 7 nets.
+
+Circuit sky130_fd_sc_hd__buf_4 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__and2_2'
+Circuit sky130_fd_sc_hd__and2_2 contains 0 device instances.
+Circuit contains 0 nets, and 7 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__and2_2'
+Circuit sky130_fd_sc_hd__and2_2 contains 8 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+Circuit contains 9 nets.
+
+Circuit sky130_fd_sc_hd__and2_2 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__clkbuf_1'
+Circuit sky130_fd_sc_hd__clkbuf_1 contains 0 device instances.
+Circuit contains 0 nets, and 6 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__clkbuf_1'
+Circuit sky130_fd_sc_hd__clkbuf_1 contains 4 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+Circuit contains 7 nets.
+
+Circuit sky130_fd_sc_hd__clkbuf_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o22a_1'
+Circuit sky130_fd_sc_hd__o22a_1 contains 0 device instances.
+Circuit contains 0 nets, and 9 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o22a_1'
+Circuit sky130_fd_sc_hd__o22a_1 contains 10 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+Circuit contains 13 nets.
+
+Circuit sky130_fd_sc_hd__o22a_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__or3_4'
+Circuit sky130_fd_sc_hd__or3_4 contains 0 device instances.
+Circuit contains 0 nets, and 8 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__or3_4'
+Circuit sky130_fd_sc_hd__or3_4 contains 14 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   7
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   7
+Circuit contains 11 nets.
+
+Circuit sky130_fd_sc_hd__or3_4 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a211o_1'
+Circuit sky130_fd_sc_hd__a211o_1 contains 0 device instances.
+Circuit contains 0 nets, and 9 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a211o_1'
+Circuit sky130_fd_sc_hd__a211o_1 contains 10 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+Circuit contains 13 nets.
+
+Circuit sky130_fd_sc_hd__a211o_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a221o_1'
+Circuit sky130_fd_sc_hd__a221o_1 contains 0 device instances.
+Circuit contains 0 nets, and 10 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a221o_1'
+Circuit sky130_fd_sc_hd__a221o_1 contains 12 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+Circuit contains 15 nets.
+
+Circuit sky130_fd_sc_hd__a221o_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a2bb2o_2'
+Circuit sky130_fd_sc_hd__a2bb2o_2 contains 0 device instances.
+Circuit contains 0 nets, and 9 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a2bb2o_2'
+Circuit sky130_fd_sc_hd__a2bb2o_2 contains 14 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   7
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   7
+Circuit contains 14 nets.
+
+Circuit sky130_fd_sc_hd__a2bb2o_2 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nor3_1'
+Circuit sky130_fd_sc_hd__nor3_1 contains 0 device instances.
+Circuit contains 0 nets, and 8 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nor3_1'
+Circuit sky130_fd_sc_hd__nor3_1 contains 6 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+Circuit contains 10 nets.
+
+Circuit sky130_fd_sc_hd__nor3_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a21boi_2'
+Circuit sky130_fd_sc_hd__a21boi_2 contains 0 device instances.
+Circuit contains 0 nets, and 8 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a21boi_2'
+Circuit sky130_fd_sc_hd__a21boi_2 contains 14 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   7
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   7
+Circuit contains 12 nets.
+
+Circuit sky130_fd_sc_hd__a21boi_2 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nand2_8'
+Circuit sky130_fd_sc_hd__nand2_8 contains 0 device instances.
+Circuit contains 0 nets, and 7 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nand2_8'
+Circuit sky130_fd_sc_hd__nand2_8 contains 32 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:  16
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  16
+Circuit contains 8 nets.
+
+Circuit sky130_fd_sc_hd__nand2_8 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nand2_2'
+Circuit sky130_fd_sc_hd__nand2_2 contains 0 device instances.
+Circuit contains 0 nets, and 7 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nand2_2'
+Circuit sky130_fd_sc_hd__nand2_2 contains 8 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+Circuit contains 8 nets.
+
+Circuit sky130_fd_sc_hd__nand2_2 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nand2b_1'
+Circuit sky130_fd_sc_hd__nand2b_1 contains 0 device instances.
+Circuit contains 0 nets, and 7 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nand2b_1'
+Circuit sky130_fd_sc_hd__nand2b_1 contains 6 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+Circuit contains 9 nets.
+
+Circuit sky130_fd_sc_hd__nand2b_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nand2b_4'
+Circuit sky130_fd_sc_hd__nand2b_4 contains 0 device instances.
+Circuit contains 0 nets, and 7 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nand2b_4'
+Circuit sky130_fd_sc_hd__nand2b_4 contains 18 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   9
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   9
+Circuit contains 9 nets.
+
+Circuit sky130_fd_sc_hd__nand2b_4 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__clkinv_4'
+Circuit sky130_fd_sc_hd__clkinv_4 contains 0 device instances.
+Circuit contains 0 nets, and 6 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__clkinv_4'
+Circuit sky130_fd_sc_hd__clkinv_4 contains 10 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+Circuit contains 6 nets.
+
+Circuit sky130_fd_sc_hd__clkinv_4 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o41a_1'
+Circuit sky130_fd_sc_hd__o41a_1 contains 0 device instances.
+Circuit contains 0 nets, and 10 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o41a_1'
+Circuit sky130_fd_sc_hd__o41a_1 contains 12 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+Circuit contains 15 nets.
+
+Circuit sky130_fd_sc_hd__o41a_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__or4_2'
+Circuit sky130_fd_sc_hd__or4_2 contains 0 device instances.
+Circuit contains 0 nets, and 9 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__or4_2'
+Circuit sky130_fd_sc_hd__or4_2 contains 12 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+Circuit contains 13 nets.
+
+Circuit sky130_fd_sc_hd__or4_2 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a32o_1'
+Circuit sky130_fd_sc_hd__a32o_1 contains 0 device instances.
+Circuit contains 0 nets, and 10 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a32o_1'
+Circuit sky130_fd_sc_hd__a32o_1 contains 12 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+Circuit contains 15 nets.
+
+Circuit sky130_fd_sc_hd__a32o_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__or4_1'
+Circuit sky130_fd_sc_hd__or4_1 contains 0 device instances.
+Circuit contains 0 nets, and 9 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__or4_1'
+Circuit sky130_fd_sc_hd__or4_1 contains 10 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+Circuit contains 13 nets.
+
+Circuit sky130_fd_sc_hd__or4_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a22o_1'
+Circuit sky130_fd_sc_hd__a22o_1 contains 0 device instances.
+Circuit contains 0 nets, and 9 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a22o_1'
+Circuit sky130_fd_sc_hd__a22o_1 contains 10 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+Circuit contains 13 nets.
+
+Circuit sky130_fd_sc_hd__a22o_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o211ai_4'
+Circuit sky130_fd_sc_hd__o211ai_4 contains 0 device instances.
+Circuit contains 0 nets, and 9 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o211ai_4'
+Circuit sky130_fd_sc_hd__o211ai_4 contains 32 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:  16
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  16
+Circuit contains 14 nets.
+
+Circuit sky130_fd_sc_hd__o211ai_4 contains no devices.
+
+Contents of circuit 1:  Circuit: 'selftest_core'
+Circuit selftest_core contains 3399 device instances.
+  Class: sky130_fd_sc_hd__a41o_1 instances:   1
+  Class: sky130_fd_sc_hd__a31o_1 instances:   2
+  Class: sky130_fd_sc_hd__a21o_1 instances:   1
+  Class: CF_SRAM_1024x32       instances:   1
+  Class: sky130_fd_sc_hd__clkbuf_16 instances:   3
+  Class: sky130_fd_sc_hd__dfxtp_1 instances:  15
+  Class: sky130_fd_sc_hd__dfxtp_4 instances:  12
+  Class: sky130_fd_sc_hd__or4_1 instances:   1
+  Class: sky130_fd_sc_hd__or4_2 instances:   1
+  Class: sky130_fd_sc_hd__or4_4 instances:   1
+  Class: sky130_fd_sc_hd__buf_1 instances:  12
+  Class: sky130_fd_sc_hd__buf_4 instances:   1
+  Class: sky130_fd_sc_hd__a2bb2o_2 instances:   1
+  Class: sky130_fd_sc_hd__xor2_1 instances:   3
+  Class: sky130_fd_sc_hd__and4_1 instances:   3
+  Class: sky130_fd_sc_hd__inv_2 instances:   6
+  Class: sky130_fd_sc_hd__clkbuf_1 instances:  10
+  Class: sky130_fd_sc_hd__or3_4 instances:   1
+  Class: sky130_fd_sc_hd__and2b_1 instances:   1
+  Class: sky130_fd_sc_hd__conb_1 instances:  67
+  Class: sky130_fd_sc_hd__a21boi_2 instances:   1
+  Class: sky130_fd_sc_hd__clkinv_4 instances:   1
+  Class: sky130_fd_sc_hd__and3_1 instances:   4
+  Class: sky130_fd_sc_hd__decap_3 instances: 312
+  Class: sky130_fd_sc_hd__dlygate4sd3_1 instances:  11
+  Class: sky130_fd_sc_hd__or2_1 instances:   2
+  Class: sky130_fd_sc_hd__nand2_1 instances:   3
+  Class: sky130_fd_sc_hd__nand2_2 instances:   1
+  Class: sky130_fd_sc_hd__nand2_8 instances:   1
+  Class: sky130_fd_sc_hd__mux2_1 instances:   9
+  Class: sky130_fd_sc_hd__and2_1 instances:  13
+  Class: sky130_fd_sc_hd__and2_2 instances:   1
+  Class: sky130_fd_sc_hd__o22a_1 instances:   1
+  Class: sky130_fd_sc_hd__nor3b_1 instances:   1
+  Class: sky130_fd_sc_hd__nand2b_1 instances:   1
+  Class: sky130_fd_sc_hd__nand2b_4 instances:   1
+  Class: sky130_fd_sc_hd__diode_2 instances:  28
+  Class: sky130_fd_sc_hd__a221o_1 instances:   1
+  Class: sky130_fd_sc_hd__a211o_1 instances:   1
+  Class: sky130_fd_sc_hd__or4bb_1 instances:   4
+  Class: sky130_fd_sc_hd__nor3_1 instances:   1
+  Class: sky130_fd_sc_hd__a32o_1 instances:   1
+  Class: sky130_fd_sc_hd__o41a_1 instances:   1
+  Class: sky130_fd_sc_hd__a22o_1 instances:   1
+  Class: sky130_fd_sc_hd__o2bb2a_1 instances:   1
+  Class: sky130_fd_sc_hd__o21a_1 instances:   7
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances: 376
+  Class: sky130_fd_sc_hd__a21oi_1 instances:   6
+  Class: sky130_fd_sc_hd__fill_1 instances: 360
+  Class: sky130_fd_sc_hd__fill_2 instances: 311
+  Class: sky130_fd_sc_hd__fill_4 instances: 285
+  Class: sky130_fd_sc_hd__fill_8 instances: 113
+  Class: sky130_ef_sc_hd__decap_40_12 instances: 1386
+  Class: sky130_fd_sc_hd__o211ai_4 instances:   1
+  Class: sky130_fd_sc_hd__clkinv_16 instances:   1
+  Class: sky130_fd_sc_hd__nor2_1 instances:   8
+Circuit contains 341 nets.
+Contents of circuit 2:  Circuit: 'selftest_core'
+Circuit selftest_core contains 3399 device instances.
+  Class: sky130_fd_sc_hd__a41o_1 instances:   1
+  Class: sky130_fd_sc_hd__a31o_1 instances:   2
+  Class: sky130_fd_sc_hd__a21o_1 instances:   1
+  Class: CF_SRAM_1024x32       instances:   1
+  Class: sky130_fd_sc_hd__clkbuf_16 instances:   3
+  Class: sky130_fd_sc_hd__dfxtp_1 instances:  15
+  Class: sky130_fd_sc_hd__dfxtp_4 instances:  12
+  Class: sky130_fd_sc_hd__or4_1 instances:   1
+  Class: sky130_fd_sc_hd__or4_2 instances:   1
+  Class: sky130_fd_sc_hd__or4_4 instances:   1
+  Class: sky130_fd_sc_hd__buf_1 instances:  12
+  Class: sky130_fd_sc_hd__buf_4 instances:   1
+  Class: sky130_fd_sc_hd__a2bb2o_2 instances:   1
+  Class: sky130_fd_sc_hd__xor2_1 instances:   3
+  Class: sky130_fd_sc_hd__and4_1 instances:   3
+  Class: sky130_fd_sc_hd__inv_2 instances:   6
+  Class: sky130_fd_sc_hd__clkbuf_1 instances:  10
+  Class: sky130_fd_sc_hd__or3_4 instances:   1
+  Class: sky130_fd_sc_hd__and2b_1 instances:   1
+  Class: sky130_fd_sc_hd__conb_1 instances:  67
+  Class: sky130_fd_sc_hd__a21boi_2 instances:   1
+  Class: sky130_fd_sc_hd__clkinv_4 instances:   1
+  Class: sky130_fd_sc_hd__and3_1 instances:   4
+  Class: sky130_fd_sc_hd__decap_3 instances: 312
+  Class: sky130_fd_sc_hd__dlygate4sd3_1 instances:  11
+  Class: sky130_fd_sc_hd__or2_1 instances:   2
+  Class: sky130_fd_sc_hd__nand2_1 instances:   3
+  Class: sky130_fd_sc_hd__nand2_2 instances:   1
+  Class: sky130_fd_sc_hd__nand2_8 instances:   1
+  Class: sky130_fd_sc_hd__mux2_1 instances:   9
+  Class: sky130_fd_sc_hd__and2_1 instances:  13
+  Class: sky130_fd_sc_hd__and2_2 instances:   1
+  Class: sky130_fd_sc_hd__o22a_1 instances:   1
+  Class: sky130_fd_sc_hd__nor3b_1 instances:   1
+  Class: sky130_fd_sc_hd__nand2b_1 instances:   1
+  Class: sky130_fd_sc_hd__nand2b_4 instances:   1
+  Class: sky130_fd_sc_hd__diode_2 instances:  28
+  Class: sky130_fd_sc_hd__a221o_1 instances:   1
+  Class: sky130_fd_sc_hd__a211o_1 instances:   1
+  Class: sky130_fd_sc_hd__or4bb_1 instances:   4
+  Class: sky130_fd_sc_hd__nor3_1 instances:   1
+  Class: sky130_fd_sc_hd__a32o_1 instances:   1
+  Class: sky130_fd_sc_hd__o41a_1 instances:   1
+  Class: sky130_fd_sc_hd__a22o_1 instances:   1
+  Class: sky130_fd_sc_hd__o2bb2a_1 instances:   1
+  Class: sky130_fd_sc_hd__o21a_1 instances:   7
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances: 376
+  Class: sky130_fd_sc_hd__a21oi_1 instances:   6
+  Class: sky130_fd_sc_hd__fill_1 instances: 360
+  Class: sky130_fd_sc_hd__fill_2 instances: 311
+  Class: sky130_fd_sc_hd__fill_4 instances: 285
+  Class: sky130_fd_sc_hd__fill_8 instances: 113
+  Class: sky130_ef_sc_hd__decap_40_12 instances: 1386
+  Class: sky130_fd_sc_hd__o211ai_4 instances:   1
+  Class: sky130_fd_sc_hd__clkinv_16 instances:   1
+  Class: sky130_fd_sc_hd__nor2_1 instances:   8
+Circuit contains 341 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'selftest_core'
+Circuit selftest_core contains 258 device instances.
+  Class: sky130_fd_sc_hd__a41o_1 instances:   1
+  Class: sky130_fd_sc_hd__a31o_1 instances:   2
+  Class: sky130_fd_sc_hd__a21o_1 instances:   1
+  Class: CF_SRAM_1024x32       instances:   1
+  Class: sky130_fd_sc_hd__clkbuf_16 instances:   3
+  Class: sky130_fd_sc_hd__dfxtp_1 instances:  15
+  Class: sky130_fd_sc_hd__dfxtp_4 instances:  12
+  Class: sky130_fd_sc_hd__or4_1 instances:   1
+  Class: sky130_fd_sc_hd__or4_2 instances:   1
+  Class: sky130_fd_sc_hd__or4_4 instances:   1
+  Class: sky130_fd_sc_hd__buf_1 instances:  12
+  Class: sky130_fd_sc_hd__buf_4 instances:   1
+  Class: sky130_fd_sc_hd__a2bb2o_2 instances:   1
+  Class: sky130_fd_sc_hd__xor2_1 instances:   3
+  Class: sky130_fd_sc_hd__and4_1 instances:   3
+  Class: sky130_fd_sc_hd__inv_2 instances:   6
+  Class: sky130_fd_sc_hd__clkbuf_1 instances:  10
+  Class: sky130_fd_sc_hd__or3_4 instances:   1
+  Class: sky130_fd_sc_hd__and2b_1 instances:   1
+  Class: sky130_fd_sc_hd__conb_1 instances:  67
+  Class: sky130_fd_sc_hd__a21boi_2 instances:   1
+  Class: sky130_fd_sc_hd__clkinv_4 instances:   1
+  Class: sky130_fd_sc_hd__and3_1 instances:   4
+  Class: sky130_fd_sc_hd__decap_3 instances:   1
+  Class: sky130_fd_sc_hd__dlygate4sd3_1 instances:  11
+  Class: sky130_fd_sc_hd__or2_1 instances:   2
+  Class: sky130_fd_sc_hd__nand2_1 instances:   3
+  Class: sky130_fd_sc_hd__nand2_2 instances:   1
+  Class: sky130_fd_sc_hd__nand2_8 instances:   1
+  Class: sky130_fd_sc_hd__mux2_1 instances:   9
+  Class: sky130_fd_sc_hd__and2_1 instances:  13
+  Class: sky130_fd_sc_hd__and2_2 instances:   1
+  Class: sky130_fd_sc_hd__o22a_1 instances:   1
+  Class: sky130_fd_sc_hd__nor3b_1 instances:   1
+  Class: sky130_fd_sc_hd__nand2b_1 instances:   1
+  Class: sky130_fd_sc_hd__nand2b_4 instances:   1
+  Class: sky130_fd_sc_hd__diode_2 instances:  23
+  Class: sky130_fd_sc_hd__a221o_1 instances:   1
+  Class: sky130_fd_sc_hd__a211o_1 instances:   1
+  Class: sky130_fd_sc_hd__or4bb_1 instances:   4
+  Class: sky130_fd_sc_hd__nor3_1 instances:   1
+  Class: sky130_fd_sc_hd__a32o_1 instances:   1
+  Class: sky130_fd_sc_hd__o41a_1 instances:   1
+  Class: sky130_fd_sc_hd__a22o_1 instances:   1
+  Class: sky130_fd_sc_hd__o2bb2a_1 instances:   1
+  Class: sky130_fd_sc_hd__o21a_1 instances:   7
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances:   1
+  Class: sky130_fd_sc_hd__a21oi_1 instances:   6
+  Class: sky130_fd_sc_hd__fill_1 instances:   1
+  Class: sky130_fd_sc_hd__fill_2 instances:   1
+  Class: sky130_fd_sc_hd__fill_4 instances:   1
+  Class: sky130_fd_sc_hd__fill_8 instances:   1
+  Class: sky130_ef_sc_hd__decap_40_12 instances:   1
+  Class: sky130_fd_sc_hd__o211ai_4 instances:   1
+  Class: sky130_fd_sc_hd__clkinv_16 instances:   1
+  Class: sky130_fd_sc_hd__nor2_1 instances:   8
+Circuit contains 341 nets.
+Contents of circuit 2:  Circuit: 'selftest_core'
+Circuit selftest_core contains 258 device instances.
+  Class: sky130_fd_sc_hd__a41o_1 instances:   1
+  Class: sky130_fd_sc_hd__a31o_1 instances:   2
+  Class: sky130_fd_sc_hd__a21o_1 instances:   1
+  Class: CF_SRAM_1024x32       instances:   1
+  Class: sky130_fd_sc_hd__clkbuf_16 instances:   3
+  Class: sky130_fd_sc_hd__dfxtp_1 instances:  15
+  Class: sky130_fd_sc_hd__dfxtp_4 instances:  12
+  Class: sky130_fd_sc_hd__or4_1 instances:   1
+  Class: sky130_fd_sc_hd__or4_2 instances:   1
+  Class: sky130_fd_sc_hd__or4_4 instances:   1
+  Class: sky130_fd_sc_hd__buf_1 instances:  12
+  Class: sky130_fd_sc_hd__buf_4 instances:   1
+  Class: sky130_fd_sc_hd__a2bb2o_2 instances:   1
+  Class: sky130_fd_sc_hd__xor2_1 instances:   3
+  Class: sky130_fd_sc_hd__and4_1 instances:   3
+  Class: sky130_fd_sc_hd__inv_2 instances:   6
+  Class: sky130_fd_sc_hd__clkbuf_1 instances:  10
+  Class: sky130_fd_sc_hd__or3_4 instances:   1
+  Class: sky130_fd_sc_hd__and2b_1 instances:   1
+  Class: sky130_fd_sc_hd__conb_1 instances:  67
+  Class: sky130_fd_sc_hd__a21boi_2 instances:   1
+  Class: sky130_fd_sc_hd__clkinv_4 instances:   1
+  Class: sky130_fd_sc_hd__and3_1 instances:   4
+  Class: sky130_fd_sc_hd__decap_3 instances:   1
+  Class: sky130_fd_sc_hd__dlygate4sd3_1 instances:  11
+  Class: sky130_fd_sc_hd__or2_1 instances:   2
+  Class: sky130_fd_sc_hd__nand2_1 instances:   3
+  Class: sky130_fd_sc_hd__nand2_2 instances:   1
+  Class: sky130_fd_sc_hd__nand2_8 instances:   1
+  Class: sky130_fd_sc_hd__mux2_1 instances:   9
+  Class: sky130_fd_sc_hd__and2_1 instances:  13
+  Class: sky130_fd_sc_hd__and2_2 instances:   1
+  Class: sky130_fd_sc_hd__o22a_1 instances:   1
+  Class: sky130_fd_sc_hd__nor3b_1 instances:   1
+  Class: sky130_fd_sc_hd__nand2b_1 instances:   1
+  Class: sky130_fd_sc_hd__nand2b_4 instances:   1
+  Class: sky130_fd_sc_hd__diode_2 instances:  23
+  Class: sky130_fd_sc_hd__a221o_1 instances:   1
+  Class: sky130_fd_sc_hd__a211o_1 instances:   1
+  Class: sky130_fd_sc_hd__or4bb_1 instances:   4
+  Class: sky130_fd_sc_hd__nor3_1 instances:   1
+  Class: sky130_fd_sc_hd__a32o_1 instances:   1
+  Class: sky130_fd_sc_hd__o41a_1 instances:   1
+  Class: sky130_fd_sc_hd__a22o_1 instances:   1
+  Class: sky130_fd_sc_hd__o2bb2a_1 instances:   1
+  Class: sky130_fd_sc_hd__o21a_1 instances:   7
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances:   1
+  Class: sky130_fd_sc_hd__a21oi_1 instances:   6
+  Class: sky130_fd_sc_hd__fill_1 instances:   1
+  Class: sky130_fd_sc_hd__fill_2 instances:   1
+  Class: sky130_fd_sc_hd__fill_4 instances:   1
+  Class: sky130_fd_sc_hd__fill_8 instances:   1
+  Class: sky130_ef_sc_hd__decap_40_12 instances:   1
+  Class: sky130_fd_sc_hd__o211ai_4 instances:   1
+  Class: sky130_fd_sc_hd__clkinv_16 instances:   1
+  Class: sky130_fd_sc_hd__nor2_1 instances:   8
+Circuit contains 341 nets.
+
+Circuit 1 contains 258 devices, Circuit 2 contains 258 devices.
+Circuit 1 contains 341 nets,    Circuit 2 contains 341 nets.
+
+
+Final result: 
+Circuits match uniquely.
+.
+Logging to file "/Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/openlane/selftest_core/runs/26_12_05_10_47/63-netgen-lvs/reports/lvs.netgen.rpt" disabled
+LVS Done.

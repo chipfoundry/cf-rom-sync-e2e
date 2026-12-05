@@ -1,0 +1,230 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= nom_ss_100C_1v60 Corner ===================================
+
+Startpoint: u_sram (rising edge-triggered flip-flop clocked by CLK)
+Endpoint: _255_ (rising edge-triggered flip-flop clocked by CLK)
+Path Group: CLK
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock CLK (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.050883    0.000000    0.000000    0.000000 ^ CLK (in)
+                                                         CLK (net)
+                      0.016738    0.008369    0.008369 ^ clkbuf_0_CLK/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.024461    0.072922    0.204142    0.212511 ^ clkbuf_0_CLK/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_0_CLK (net)
+                      0.072950    0.000629    0.213141 ^ clkbuf_1_1__f_CLK/A (sky130_fd_sc_hd__clkbuf_16)
+    12    0.178670    0.292048    0.386584    0.599724 ^ clkbuf_1_1__f_CLK/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_1_1__leaf_CLK (net)
+                      0.296320    0.028353    0.628077 ^ u_sram/CLKin (CF_SRAM_1024x32)
+     3    0.059024    0.048103    2.367888    2.995965 v u_sram/DO[17] (CF_SRAM_1024x32)
+                                                         sram_do[17] (net)
+                      0.053910    0.012048    3.008013 v _187_/A (sky130_fd_sc_hd__or4bb_1)
+     1    0.013499    0.290040    1.326186    4.334199 v _187_/X (sky130_fd_sc_hd__or4bb_1)
+                                                         _043_ (net)
+                      0.290041    0.000921    4.335120 v _203_/A (sky130_fd_sc_hd__or4_1)
+     1    0.008753    0.248167    1.393322    5.728442 v _203_/X (sky130_fd_sc_hd__or4_1)
+                                                         _059_ (net)
+                      0.248167    0.000330    5.728772 v _204_/D (sky130_fd_sc_hd__or4_2)
+     1    0.019856    0.334121    1.568482    7.297255 v _204_/X (sky130_fd_sc_hd__or4_2)
+                                                         _060_ (net)
+                      0.334121    0.001856    7.299110 v _205_/A4 (sky130_fd_sc_hd__o41a_1)
+     1    0.007529    0.159190    0.754255    8.053366 v _205_/X (sky130_fd_sc_hd__o41a_1)
+                                                         _061_ (net)
+                      0.159190    0.000324    8.053690 v _206_/A2 (sky130_fd_sc_hd__o21a_1)
+     1    0.002460    0.061902    0.338971    8.392660 v _206_/X (sky130_fd_sc_hd__o21a_1)
+                                                         _015_ (net)
+                      0.061902    0.000074    8.392734 v _255_/D (sky130_fd_sc_hd__dfxtp_1)
+                                              8.392734   data arrival time
+
+                                 25.000000   25.000000   clock CLK (rise edge)
+                                  0.000000   25.000000   clock source latency
+     1    0.050883    0.000000    0.000000   25.000000 ^ CLK (in)
+                                                         CLK (net)
+                      0.016738    0.008368   25.008368 ^ clkbuf_0_CLK/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.024461    0.072922    0.204142   25.212511 ^ clkbuf_0_CLK/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_0_CLK (net)
+                      0.072950    0.000631   25.213140 ^ clkbuf_1_1__f_CLK/A (sky130_fd_sc_hd__clkbuf_16)
+    12    0.178670    0.292048    0.386583   25.599724 ^ clkbuf_1_1__f_CLK/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_1_1__leaf_CLK (net)
+                      0.292280    0.007049   25.606773 ^ _255_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                  0.000000   25.606773   clock reconvergence pessimism
+                                 -0.205751   25.401022   library setup time
+                                             25.401022   data required time
+---------------------------------------------------------------------------------------------
+                                             25.401022   data required time
+                                             -8.392734   data arrival time
+---------------------------------------------------------------------------------------------
+                                             17.008289   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= nom_ss_100C_1v60 Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= nom_ss_100C_1v60 Corner ===================================
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 69 unannotated drivers.
+ clkload0/Y
+ selftest_core_24/HI
+ selftest_core_25/HI
+ selftest_core_49/LO
+ selftest_core_50/LO
+ u_sram/ScanOutCC
+ u_sram_26/HI
+ u_sram_27/HI
+ u_sram_28/HI
+ u_sram_29/HI
+ u_sram_30/HI
+ u_sram_31/HI
+ u_sram_32/HI
+ u_sram_33/HI
+ u_sram_34/HI
+ u_sram_35/HI
+ u_sram_36/HI
+ u_sram_37/HI
+ u_sram_38/HI
+ u_sram_39/HI
+ u_sram_40/HI
+ u_sram_41/HI
+ u_sram_42/HI
+ u_sram_43/HI
+ u_sram_44/HI
+ u_sram_45/HI
+ u_sram_46/HI
+ u_sram_47/LO
+ u_sram_48/LO
+ u_sram_51/LO
+ u_sram_52/LO
+ u_sram_53/LO
+ u_sram_54/LO
+ u_sram_55/LO
+ u_sram_56/LO
+ u_sram_57/LO
+ u_sram_58/LO
+ u_sram_59/LO
+ u_sram_60/LO
+ u_sram_61/LO
+ u_sram_62/LO
+ u_sram_63/LO
+ u_sram_64/LO
+ u_sram_65/LO
+ u_sram_66/LO
+ u_sram_67/LO
+ u_sram_68/LO
+ u_sram_69/LO
+ u_sram_70/LO
+ u_sram_71/LO
+ u_sram_72/LO
+ u_sram_73/LO
+ u_sram_74/LO
+ u_sram_75/LO
+ u_sram_76/LO
+ u_sram_77/LO
+ u_sram_78/LO
+ u_sram_79/LO
+ u_sram_80/LO
+ u_sram_81/LO
+ u_sram_82/LO
+ u_sram_83/LO
+ u_sram_84/LO
+ u_sram_85/LO
+ u_sram_86/LO
+ u_sram_87/LO
+ u_sram_88/LO
+ u_sram_89/LO
+ u_sram_90/LO
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 0
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
+Warning: There are 63 unconstrained endpoints.
+  io_oeb_lo[0]
+  io_oeb_lo[1]
+  rom_en
+  rom_oe
+  u_sram/BEN[0]
+  u_sram/BEN[10]
+  u_sram/BEN[11]
+  u_sram/BEN[12]
+  u_sram/BEN[13]
+  u_sram/BEN[14]
+  u_sram/BEN[15]
+  u_sram/BEN[16]
+  u_sram/BEN[17]
+  u_sram/BEN[18]
+  u_sram/BEN[19]
+  u_sram/BEN[1]
+  u_sram/BEN[20]
+  u_sram/BEN[21]
+  u_sram/BEN[22]
+  u_sram/BEN[23]
+  u_sram/BEN[24]
+  u_sram/BEN[25]
+  u_sram/BEN[26]
+  u_sram/BEN[27]
+  u_sram/BEN[28]
+  u_sram/BEN[29]
+  u_sram/BEN[2]
+  u_sram/BEN[30]
+  u_sram/BEN[31]
+  u_sram/BEN[3]
+  u_sram/BEN[4]
+  u_sram/BEN[5]
+  u_sram/BEN[6]
+  u_sram/BEN[7]
+  u_sram/BEN[8]
+  u_sram/BEN[9]
+  u_sram/DI[10]
+  u_sram/DI[11]
+  u_sram/DI[12]
+  u_sram/DI[13]
+  u_sram/DI[14]
+  u_sram/DI[15]
+  u_sram/DI[16]
+  u_sram/DI[17]
+  u_sram/DI[18]
+  u_sram/DI[19]
+  u_sram/DI[20]
+  u_sram/DI[21]
+  u_sram/DI[22]
+  u_sram/DI[23]
+  u_sram/DI[24]
+  u_sram/DI[25]
+  u_sram/DI[26]
+  u_sram/DI[27]
+  u_sram/DI[28]
+  u_sram/DI[29]
+  u_sram/DI[30]
+  u_sram/DI[31]
+  u_sram/SM
+  u_sram/ScanInCC
+  u_sram/ScanInDL
+  u_sram/ScanInDR
+  u_sram/TM
