@@ -13,6 +13,8 @@
 //   * boot ROM output equals boot.hex[addr]
 //   * data1 ROM output equals data1.hex[addr]
 //   * SRAM read-back equals sram_pattern(addr) written in the write phase
+// After the self-test, reads every address of both ROMs back through
+// la_data_in[9:0] / la_data_out[15:0], and checks io_out[37:36] and io_oeb[37:36].
 // Also confirms the two images differ, so a swapped image cannot pass.
 
 `timescale 1ns / 1ps
@@ -21,14 +23,20 @@ module tb_user_project_wrapper;
 
     reg  clk = 1'b0;
     reg  rst = 1'b1;
-    wire [37:0] io_out;
+    wire [37:0]  io_out;
+    wire [37:0]  io_oeb;
+    wire [127:0] la_out;
+    reg  [127:0] la_in = 128'd0;
     wire done = io_out[37];
     wire pass = io_out[36];
 
     user_project_wrapper dut (
-        .wb_clk_i (clk),
-        .wb_rst_i (rst),
-        .io_out   (io_out)
+        .wb_clk_i    (clk),
+        .wb_rst_i    (rst),
+        .la_data_in  (la_in),
+        .la_data_out (la_out),
+        .io_out      (io_out),
+        .io_oeb      (io_oeb)
     );
 
     always #5 clk = ~clk;
@@ -46,6 +54,7 @@ module tb_user_project_wrapper;
     integer rom_ok_data, rom_bad_data;
     integer sram_ok, sram_bad;
     integer image_diff;
+    integer la_ok, la_bad;
     integer i;
 
     localparam [1:0] PH_ROM = 2'd0, PH_WR = 2'd1, PH_RD = 2'd2, PH_DONE = 2'd3;
@@ -65,9 +74,9 @@ module tb_user_project_wrapper;
         if (valid_d) begin
             case (ph_d)
                 PH_ROM: begin
-                    if (dut.boot_do === boot_exp[a_d]) rom_ok_boot = rom_ok_boot + 1;
+                    if (la_out[7:0] === boot_exp[a_d]) rom_ok_boot = rom_ok_boot + 1;
                     else rom_bad_boot = rom_bad_boot + 1;
-                    if (dut.data1_do === data_exp[a_d]) rom_ok_data = rom_ok_data + 1;
+                    if (la_out[15:8] === data_exp[a_d]) rom_ok_data = rom_ok_data + 1;
                     else rom_bad_data = rom_bad_data + 1;
                 end
                 PH_RD: begin
@@ -110,16 +119,32 @@ module tb_user_project_wrapper;
         // Let the last read-phase check at the negedge complete.
         repeat (2) @(posedge clk);
 
+        // Firmware-style read-back: set the address on la_data_in[9:0] and
+        // read both ROMs on la_data_out after the next rising edge.
+        la_ok = 0; la_bad = 0;
+        for (i = 0; i < 1024; i = i + 1) begin
+            @(negedge clk);
+            la_in[9:0] = i;
+            @(posedge clk);
+            #1;
+            if (la_out[7:0] === boot_exp[i] && la_out[15:8] === data_exp[i]) la_ok = la_ok + 1;
+            else la_bad = la_bad + 1;
+        end
+
         $display("boot ROM  : %0d match, %0d mismatch (of 1024)", rom_ok_boot, rom_bad_boot);
         $display("data1 ROM : %0d match, %0d mismatch (of 1024)", rom_ok_data, rom_bad_data);
         $display("SRAM      : %0d match, %0d mismatch (of 1024)", sram_ok, sram_bad);
+        $display("LA read   : %0d match, %0d mismatch (of 1024)", la_ok, la_bad);
         $display("images differ at %0d of 1024 addresses", image_diff);
-        $display("io_out[36] self_test_pass = %b, io_out[37] self_test_done = %b", pass, done);
+        $display("io_out[36] self_test_pass = %b, io_out[37] self_test_done = %b, io_oeb[37:36] = %b",
+                 pass, done, io_oeb[37:36]);
 
         if (rom_ok_boot == 1024 && rom_bad_boot == 0 &&
             rom_ok_data == 1024 && rom_bad_data == 0 &&
             sram_ok == 1024     && sram_bad == 0 &&
-            image_diff > 0 && pass === 1'b1 && done === 1'b1) begin
+            la_ok == 1024       && la_bad == 0 &&
+            image_diff > 0 && pass === 1'b1 && done === 1'b1 &&
+            io_oeb[37:36] === 2'b00) begin
             $display("PASS: ROM images and SRAM read-back confirmed");
         end else begin
             $display("FAIL");

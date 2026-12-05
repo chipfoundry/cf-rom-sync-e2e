@@ -11,6 +11,8 @@
 //   3. SRAM read: word a is read back and compared to sram_pattern(a).
 //   then self_test_done is raised and the sequencer stops.
 //   self_test_pass is high with self_test_done when every read matched.
+//   After that, la_addr drives the ROM address so firmware can read both
+//   images back on the logic analyzer.
 //
 // Power: with USE_POWER_PINS, VPWR and VGND carry the core supply and ground.
 // The SRAM's vpwrac and vpwrpc are signal pins (LEF USE SIGNAL), so they are
@@ -25,11 +27,13 @@ module selftest_core (
 `endif
     input  wire       CLK,
     input  wire       RST,
+    input  wire [9:0] la_addr,
     output wire [9:0] rom_addr,
     output wire       rom_en,
     output wire       rom_oe,
     output wire       self_test_done,
-    output wire       self_test_pass
+    output wire       self_test_pass,
+    output wire [1:0] io_oeb_lo
 );
 
     localparam [1:0] PH_ROM = 2'd0, PH_WR = 2'd1, PH_RD = 2'd2, PH_DONE = 2'd3;
@@ -52,9 +56,14 @@ module selftest_core (
         end
     end
 
-    assign rom_addr       = addr;
+    // After the sequence, firmware sets the ROM address through the LA.
+    assign rom_addr       = (phase == PH_DONE) ? la_addr : addr;
     assign rom_en         = 1'b1;
     assign rom_oe         = 1'b1;
+
+    // Output enables for the two status pads; the wrapper is elaborate-only
+    // and cannot tie constants itself.
+    assign io_oeb_lo      = 2'b00;
 
     // Pattern written to SRAM word a and expected back on read.
     function [31:0] sram_pattern(input [9:0] a);
