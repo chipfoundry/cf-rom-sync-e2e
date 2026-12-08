@@ -7,7 +7,9 @@
 	"EXTRACT_ABSTRACT": [
 		"*__fill_*",
 		"*__fakediode_*",
-		"*__tapvpwrvgnd_*"
+		"*__tapvpwrvgnd_*",
+		"*CF_ROM_SYNC_core__boot",
+		"*CF_ROM_SYNC_core__data1"
 	],
 	"EXTRACT_CREATE_SUBCUT": [
 		""
