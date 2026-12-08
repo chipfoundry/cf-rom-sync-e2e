@@ -4,9 +4,9 @@
     "name": "cf-rom-sync-e2e",
     "type": "digital",
     "user": "jdicorpo",
-    "version": "3",
+    "version": "4",
     "description": "End-to-end test: two tagged CF_ROM_SYNC instances (boot, data1) and a CF_SRAM_1024x32 self-test, on the caravel_user_project template.",
-    "user_project_wrapper_hash": "b6363de6e0ba2423025459489d06c4c4afc1af5bc7b317e29e1f3fb27cb3eebd",
+    "user_project_wrapper_hash": "b6e944f9bda7ec292ceae2e520e4512bbf2fb2c3ed46ca59c2a423b5590d0e16",
     "submission_state": "Draft",
     "github_repo_url": "https://github.com/chipfoundry/cf-rom-sync-e2e",
     "platform_project_id": "d6f0566e-e6f3-4571-843e-6d79892710fd",
@@ -48,45 +48,45 @@
   },
   "precheck": {
     "version": "1.4.0",
-    "timestamp": "2026-12-05T20:24:15.347657+00:00",
+    "timestamp": "2026-12-08T01:14:57.205029+00:00",
     "pdk": "sky130A",
-    "passed": false,
+    "passed": true,
     "checks": {
       "topcell_check": {
         "status": "pass",
-        "duration_s": 0.11
+        "duration_s": 0.1
       },
       "gpio_defines": {
         "status": "pass",
-        "duration_s": 1.07
+        "duration_s": 1.03
       },
       "xor": {
         "status": "pass",
-        "duration_s": 10.47
+        "duration_s": 10.64
       },
       "klayout_feol": {
         "status": "pass",
-        "duration_s": 7.45
+        "duration_s": 7.48
       },
       "klayout_beol": {
         "status": "pass",
-        "duration_s": 9.62
+        "duration_s": 9.55
       },
       "klayout_offgrid": {
         "status": "pass",
-        "duration_s": 5.69
+        "duration_s": 5.83
       },
       "klayout_met_min_ca_density": {
         "status": "pass",
-        "duration_s": 5.63
+        "duration_s": 5.58
       },
       "klayout_pin_label_purposes_overlapping_drawing": {
         "status": "pass",
-        "duration_s": 5.05
+        "duration_s": 5.15
       },
       "klayout_zeroarea": {
         "status": "pass",
-        "duration_s": 5.12
+        "duration_s": 5.24
       },
       "spike_check": {
         "status": "pass",
@@ -94,23 +94,22 @@
       },
       "illegal_cellname_check": {
         "status": "pass",
-        "duration_s": 0.08
+        "duration_s": 0.07
       },
       "openram_sram_check": {
         "status": "pass",
-        "duration_s": 0.07
+        "duration_s": 0.05
       },
       "lvs": {
-        "status": "fail",
-        "duration_s": 23.15,
-        "details": "LVS FAILED (stat=1), see /Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/precheck_results/05_DEC_2026___20_22_39/logs/LVS_check.log"
+        "status": "pass",
+        "duration_s": 23.72
       },
       "oeb": {
-        "status": "fail",
-        "duration_s": 1.84,
-        "details": "50 errors, 25 warnings across 38 GPIOs",
+        "status": "pass",
+        "duration_s": 1.68,
+        "details": "0 errors, 0 warnings across 38 GPIOs",
         "report": {
-          "report_relpath": "/Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/precheck_results/05_DEC_2026___20_22_39/outputs/reports/cvc.oeb.report",
+          "report_relpath": "/Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/precheck_results/08_DEC_2026___01_13_25/outputs/reports/cvc.oeb.report",
           "design_type": "caravel",
           "gpios": [
             {
@@ -228,10 +227,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 8,
@@ -243,10 +242,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 9,
@@ -258,10 +257,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 10,
@@ -273,10 +272,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 11,
@@ -288,10 +287,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 12,
@@ -303,10 +302,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 13,
@@ -318,10 +317,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 14,
@@ -333,10 +332,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 15,
@@ -348,10 +347,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 16,
@@ -363,10 +362,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 17,
@@ -378,10 +377,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 18,
@@ -393,10 +392,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 19,
@@ -408,10 +407,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 20,
@@ -423,10 +422,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 21,
@@ -438,10 +437,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 22,
@@ -453,10 +452,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 23,
@@ -468,10 +467,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 24,
@@ -483,10 +482,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 25,
@@ -498,10 +497,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 26,
@@ -513,10 +512,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 27,
@@ -528,10 +527,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 28,
@@ -543,10 +542,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 29,
@@ -558,10 +557,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 30,
@@ -573,10 +572,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 31,
@@ -588,10 +587,10 @@
               "oeb_min": null,
               "oeb_sim": null,
               "oeb_max": null,
-              "configuration": "USER_STD_ANALOG",
-              "resolved_mode": "USER_STD_ANALOG",
-              "warning_count": 1,
-              "error_count": 2
+              "configuration": "MGMT_STD_ANALOG",
+              "resolved_mode": "MGMT_STD_ANALOG",
+              "warning_count": 0,
+              "error_count": 0
             },
             {
               "gpio": 32,
@@ -684,394 +683,18 @@
               "error_count": 0
             }
           ],
-          "messages": [
-            {
-              "gpio": 7,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 7,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 7,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 8,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 8,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 8,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 9,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 9,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 9,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 10,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 10,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 10,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 11,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 11,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 11,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 12,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 12,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 12,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 13,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 13,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 13,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 14,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 14,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 14,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 15,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 15,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 15,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 16,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 16,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 16,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 17,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 17,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 17,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 18,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 18,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 18,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 19,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 19,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 19,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 20,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 20,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 20,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 21,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 21,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 21,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 22,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 22,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 22,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 23,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 23,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 23,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 24,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 24,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 24,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 25,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 25,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 25,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 26,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 26,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 26,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 27,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 27,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 27,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 28,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 28,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 28,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 29,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 29,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 29,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 30,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 30,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 30,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            },
-            {
-              "gpio": 31,
-              "severity": "error",
-              "text": "user mode requires output connection"
-            },
-            {
-              "gpio": 31,
-              "severity": "error",
-              "text": "user mode requires oeb connection"
-            },
-            {
-              "gpio": 31,
-              "severity": "warning",
-              "text": "missing analog connection to user analog gpio"
-            }
-          ],
+          "messages": [],
           "summary": {
             "total": 38,
-            "errors": 50,
-            "warnings": 25,
-            "no_issues_banner": false
+            "errors": 0,
+            "warnings": 0,
+            "no_issues_banner": true
           }
         }
       },
       "rom_image_check": {
         "status": "pass",
-        "duration_s": 0.09
+        "duration_s": 0.06
       },
       "magic_drc": {
         "status": "skip",
@@ -1079,6 +702,6 @@
         "reason": "optional (use --magic-drc to include)"
       }
     },
-    "input_file_hash": "2aa9ee826c169a7e4986bad9555800a1992265c6"
+    "input_file_hash": "40a7017630d14d14fd4772077648518b793dc7b8"
   }
 }

@@ -65,9 +65,7 @@ No libs found for macro selftest_core at corner max_ff_n40C_1v95. The module wil
 Cell 'CF_ROM_SYNC__boot' has (14) input pin(s) without antenna gate information. They might not be connected to a gate.
 Cell 'CF_ROM_SYNC__boot' has (8) output pin(s) without antenna diffusion information. They might not be driven.
 [PDN-0239] Core ring shape falls outside the die bounds.
-[PDN-0110] No via inserted between met4 and met5 at (425.4750, 336.3900) - (426.6100, 337.9900) on vssd1
-[PDN-0110] No via inserted between met4 and met5 at (425.4750, 489.5700) - (426.6100, 491.1700) on vssd1
-[PDN-0110] No via inserted between met4 and met5 at (425.4750, 642.7500) - (426.6100, 644.3500) on vssd1
+[PDN-0110] No via inserted between met4 and met5 at (194.4400, 201.1200) - (196.0400, 201.3100) on vdda2
 Bterm vssa2 is declared as a 'GROUND' pin. It will be ignored.
 Bterm vdda2 is declared as a 'POWER' pin. It will be ignored.
 Bterm vssa1 is declared as a 'GROUND' pin. It will be ignored.
@@ -943,10 +941,6 @@ Skipping…
 [GRT-0041] Net vccd1 has wires/vias outside die area.
 [GRT-0041] Net vccd1 has wires/vias outside die area.
 [GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
-[GRT-0041] Net vccd1 has wires/vias outside die area.
 [GRT-0041] Net vssd1 has wires/vias outside die area.
 [GRT-0041] Net vssd1 has wires/vias outside die area.
 [GRT-0041] Net vssd1 has wires/vias outside die area.
@@ -1172,10 +1166,6 @@ Skipping…
 [GRT-0041] Net vssd1 has wires/vias outside die area.
 [GRT-0041] Net vssd1 has wires/vias outside die area.
 [GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vssd1 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
 [GRT-0041] Net vccd2 has wires/vias outside die area.
 [GRT-0041] Net vccd2 has wires/vias outside die area.
 [GRT-0041] Net vccd2 has wires/vias outside die area.
@@ -1400,11 +1390,6 @@ Skipping…
 [GRT-0041] Net vccd2 has wires/vias outside die area.
 [GRT-0041] Net vccd2 has wires/vias outside die area.
 [GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vccd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
-[GRT-0041] Net vssd2 has wires/vias outside die area.
 [GRT-0041] Net vssd2 has wires/vias outside die area.
 [GRT-0041] Net vssd2 has wires/vias outside die area.
 [GRT-0041] Net vssd2 has wires/vias outside die area.
@@ -1629,6 +1614,19 @@ Skipping…
 [GRT-0041] Net vssd2 has wires/vias outside die area.
 [GRT-0041] Net vssd2 has wires/vias outside die area.
 [GRT-0041] Net vssd2 has wires/vias outside die area.
+[GRT-0041] Net vdda1 has wires/vias outside die area.
+[GRT-0041] Net vdda1 has wires/vias outside die area.
+[GRT-0041] Net vdda1 has wires/vias outside die area.
+[GRT-0041] Net vdda1 has wires/vias outside die area.
+[GRT-0041] Net vdda1 has wires/vias outside die area.
+[GRT-0041] Net vdda1 has wires/vias outside die area.
+[GRT-0041] Net vdda1 has wires/vias outside die area.
+[GRT-0041] Net vdda1 has wires/vias outside die area.
+[GRT-0041] Net vdda1 has wires/vias outside die area.
+[GRT-0041] Net vdda1 has wires/vias outside die area.
+[GRT-0041] Net vdda1 has wires/vias outside die area.
+[GRT-0041] Net vdda1 has wires/vias outside die area.
+[GRT-0041] Net vdda1 has wires/vias outside die area.
 [GRT-0041] Net vdda1 has wires/vias outside die area.
 [GRT-0041] Net vdda1 has wires/vias outside die area.
 [GRT-0041] Net vdda1 has wires/vias outside die area.

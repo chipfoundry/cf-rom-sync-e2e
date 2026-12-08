@@ -94,8 +94,8 @@ No property perim found for device sky130_fd_pr__special_pfet_01v8_hvt
 No property topography found for device sky130_fd_pr__special_pfet_01v8_hvt
 No property value found for device sky130_fd_pr__diode_pw2nd_05v5
 No property mult found for device sky130_fd_pr__diode_pw2nd_05v5
-Comparison output logged to file /Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/openlane/user_project_wrapper/runs/26_12_05_11_27/59-netgen-lvs/reports/lvs.netgen.rpt
-Logging to file "/Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/openlane/user_project_wrapper/runs/26_12_05_11_27/59-netgen-lvs/reports/lvs.netgen.rpt" enabled
+Comparison output logged to file /Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/openlane/user_project_wrapper/runs/26_12_07_17_06/59-netgen-lvs/reports/lvs.netgen.rpt
+Logging to file "/Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/openlane/user_project_wrapper/runs/26_12_07_17_06/59-netgen-lvs/reports/lvs.netgen.rpt" enabled
 
 Contents of circuit 1:  Circuit: 'CF_ROM_SYNC__boot'
 Circuit CF_ROM_SYNC__boot contains 0 device instances.
@@ -144,5 +144,5 @@ Circuit 1 contains 46 nets,    Circuit 2 contains 46 nets.
 Final result: 
 Circuits match uniquely.
 .
-Logging to file "/Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/openlane/user_project_wrapper/runs/26_12_05_11_27/59-netgen-lvs/reports/lvs.netgen.rpt" disabled
+Logging to file "/Users/jeffdi/Projects/chipignite-ip/cf-rom-sync-e2e/openlane/user_project_wrapper/runs/26_12_07_17_06/59-netgen-lvs/reports/lvs.netgen.rpt" disabled
 LVS Done.

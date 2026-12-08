@@ -1,7 +1,7 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1796496517
+timestamp 1796691949
 << viali >>
 rect 65717 84541 65751 84575
 rect 65717 83453 65751 83487
@@ -64370,7 +64370,7 @@ timestamp 1
 transform 1 0 73140 0 -1 85952
 box -38 -48 130 592
 use CF_SRAM_1024x32  u_sram
-timestamp 1624826933
+timestamp 1625172698
 transform 0 -1 63375 1 0 8000
 box 0 0 77574 61355
 use sky130_fd_sc_hd__conb_1  u_sram_26

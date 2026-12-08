@@ -119,7 +119,7 @@ library (user_project_wrapper) {
     pin("wb_clk_i") {
       direction : input;
       clock : true;
-      capacitance : 0.0809;
+      capacitance : 0.0811;
     }
     pin("wb_rst_i") {
       direction : input;
@@ -425,11 +425,11 @@ library (user_project_wrapper) {
       capacitance : 0.0000;
     pin("io_oeb[37]") {
       direction : output;
-      capacitance : 0.1124;
+      capacitance : 0.1131;
     }
     pin("io_oeb[36]") {
       direction : output;
-      capacitance : 0.0962;
+      capacitance : 0.0969;
     }
     pin("io_oeb[35]") {
       direction : output;
@@ -582,11 +582,11 @@ library (user_project_wrapper) {
       capacitance : 0.0000;
     pin("io_out[37]") {
       direction : output;
-      capacitance : 0.0872;
+      capacitance : 0.0879;
     }
     pin("io_out[36]") {
       direction : output;
-      capacitance : 0.0635;
+      capacitance : 0.0643;
     }
     pin("io_out[35]") {
       direction : output;
